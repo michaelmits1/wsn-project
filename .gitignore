@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Docker volumes (in case anyone uses bind mounts)
+mongo_data/
+grafana_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
