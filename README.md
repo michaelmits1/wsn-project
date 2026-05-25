@@ -4,7 +4,7 @@
 (WSN) με κόμβους TelosB: από τη συλλογή των μετρήσεων στους motes, μέχρι την
 αποθήκευση, οπτικοποίηση και στατιστική ανάλυση/πρόβλεψη. Η αρχιτεκτονική
 χωρίζεται σε δύο μηχανήματα - ένα Linux PC που διαχειρίζεται τους motes και
-ένα Mac που φιλοξενεί το backend (ingest API, MongoDB, Grafana, Jupyter).
+ένα άλλο laptop που φιλοξενεί το backend (ingest API, MongoDB, Grafana, Jupyter).
 
 ## 1ο μέρος
 
